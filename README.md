@@ -1,5 +1,7 @@
 # Customer Service Management System
 
+A multi-stakeholder Bus Booking and Customer Service System with dashboards for Feedback, Complaints, Ticketing, and operational management.
+
 [![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -57,6 +59,8 @@ As a **Customer Service Officer**, my responsibilities include:
 - **Frontend:** HTML, CSS, JavaScript, Bootstrap  
 - **Backend:** Java / Python / C# (replace with your actual language)  
 - **Database:** MySQL / PostgreSQL / SQLite (replace with your actual DB)
+
+
 
 
 
